@@ -95,6 +95,6 @@ Open in browser:
 
 🙌 Author
 
-R Kiran Kumar
+Vijayasree K
 CSE Student
-GitHub: https://github.com/YOUR-USERNAME
+GitHub: https://github.com/vijayasreek
